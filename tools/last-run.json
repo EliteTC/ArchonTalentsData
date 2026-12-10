@@ -1,9 +1,9 @@
 {
   "source": "parses",
-  "builds": 1740,
+  "builds": 1756,
   "perSource": {
-    "parses.gg": 1740
+    "parses.gg": 1756
   },
-  "gameBuild": "12.1.7.71319",
-  "generatedAt": "2026-12-09 19:05:29"
+  "gameBuild": "12.1.7.71368",
+  "generatedAt": "2026-12-10 20:59:16"
 }
